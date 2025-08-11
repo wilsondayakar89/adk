@@ -1,0 +1,10 @@
+google-cloud-secret-manager==2.19.0
+db-dtypes
+google-cloud-alloydb
+google-cloud-alloydb-connector
+immutabledict
+pg8000
+sqlglot
+immutabledict
+google-adk
+google-genai
